@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Jetpack Compose</string>
+
+    <string name="card1">Cyberpunk 2077</string>
+    <string name="card2">Ведьмак 3: Дикая Охота</string>
+    <string name="card3">ELDEN RING</string>
+    <string name="card4">God of War: Рагнарёк</string>
+    <string name="card5">Red Dead Redemption 2</string>
+
+    <string name="card1_description">Cyberpunk 2077 — компьютерная игра в жанре action/RPG 2020 года, разработанная и изданная польской студией CD Projekt. Сюжет разворачивается в Найт-Сити — открытом мире, действие которого происходит во вселенной Cyberpunk. Игрок управляет наёмником Ви, который может быть кастомизирован под разный стиль игры.</string>
+    <string name="card2_description">Ведьмак 3: Дикая Охота — компьютерная игра в жанре action/RPG 2015 года, разработанная польской студией CD Projekt Red по мотивам серии романов Анджея Сапковского. Это третья игра в серии, продолжение игры Ведьмак 2: Убийцы королей. Сюжет повествует о ведьмаке Геральте из Ривии, который ищет свою приёмную дочь Цири.</string>
+    <string name="card3_description">Elden Ring — компьютерная игра в жанре action/RPG 2022 года, разработанная японской студией FromSoftware и изданная Bandai Namco Entertainment. Режиссёром игры выступил Хидетака Миядзаки, а мифологию для неё создал американский писатель Джордж Р. Р. Мартин. Действие происходит в Междуземье, где игрок сражается с демоническими существами.</string>
+    <string name="card4_description">God of War: Рагнарёк — компьютерная игра в жанре action-adventure 2022 года, разработанная студией Santa Monica Studio и изданная Sony Interactive Entertainment. Это девятая игра в серии God of War, основанная на скандинавской мифологии. Кратос и его сын Атрей должны сразиться с богами Асгарда во время Рагнарёка.</string>
+    <string name="card5_description">Red Dead Redemption 2 — приключенческий боевик в стиле вестерн 2018 года, разработанный и выпущенный компанией Rockstar Games. Действие игры происходит в 1899 году на Диком Западе. Игрок управляет Артуром Морганом, членом банды Датча ван дер Линде, который пытается выжить в эпоху индустриализации.</string>
+</resources>
